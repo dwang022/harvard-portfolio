@@ -1,4 +1,4 @@
-# Harvard University Project Portfolio (09/2026–Present)
+# Harvard University Project Portfolio (2026–Present)
 
 ---
 
