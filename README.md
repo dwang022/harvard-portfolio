@@ -24,21 +24,21 @@ Everything that comes after training a model: building, deploying, and scaling a
 Building mathematical models of real problems and turning them into computational systems that can be tested and trusted, with examples from stock prices and disease spread to large language models.
 
 - **Simulating whether a hypothetical Planet Nine lines up the orbits of distant objects beyond Neptune, and fitting a stochastic model that reproduces the effect about 100,000× faster than the N-body simulations. ([Report](reports/am215-planet-nine.pdf))**  
-  *Collaborator(s):* Hogan Choi 
+  *Collaborator(s):* Hogan Choi  
   *Tools:* Python (REBOUND N-body integrators)
 
 **Visualization (CS 1710)** · Prof. Hanspeter Pfister  
 Design principles and techniques for visualizing data, including visual perception, interaction, and building interactive visualizations for the web.
 
 - **The Search for Planet Nine: an interactive, guided walkthrough of the case for a ninth planet, built from real telescope catalogues. ([Site](https://dwang022.github.io/cs1710-planet-nine/))**  
-  *Award:* Best Project Award
-  *Collaborator(s):* Russell Luo, Gabe Gonzalez
+  *Award:* Best Project Award  
+  *Collaborator(s):* Russell Luo, Gabe Gonzalez  
   *Tools:* JavaScript (D3), HTML/CSS
 
 **Data Science 1: Introduction to Data Science (AC 209A)** · Prof. Pavlos Protopapas  
 Working with messy, real-world data to make predictions using statistical and machine learning methods, plus the graduate-level advanced sections on the math behind them.
 
-- **Predicting soccer players' market values from public match data across 14 European leagues, with a gradient boosting model compared against a feed-forward neural network. ([Report](reports/ac209a-soccer-market-values.pdf), [Site](https://dwang022.github.io/cs1090a-final-project/))**
+- **Predicting soccer players' market values from public match data across 14 European leagues, with a gradient boosting model compared against a feed-forward neural network. ([Report](reports/ac209a-soccer-market-values.pdf), [Site](https://dwang022.github.io/cs1090a-final-project/))**  
   *Collaborator(s):* Russell Luo, Tae Jun Cha, Aviel Eng (MIT)  
   *Tools:* Python (LightGBM, scikit-learn, InterpretML, SciPy)
 
