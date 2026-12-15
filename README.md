@@ -32,7 +32,7 @@ Building mathematical models of real problems and turning them into computationa
 
 Design principles and techniques for visualizing data, including visual perception, interaction, and building interactive visualizations for the web.
 
-**Project:** [The Search for Planet Nine](https://dwang022.github.io/cs1710-planet-nine/)
+**Project:** [The Search for Planet Nine](https://dwang022.github.io/cs1710-planet-nine/)　 [Code ↗](https://github.com/dwang022/cs1710-planet-nine)
 
 ---
 
